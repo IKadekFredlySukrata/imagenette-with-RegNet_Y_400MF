@@ -1,0 +1,1 @@
+Dataset: [Imagenette: 160px](https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-160.tgz)
